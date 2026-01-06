@@ -1,0 +1,7 @@
+{
+  "name": "Omnisocial - Content Engineering Suite",
+  "description": "A high-performance AI-powered dashboard for content engineering, normalization, and strategic planning across multiple social platforms.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
